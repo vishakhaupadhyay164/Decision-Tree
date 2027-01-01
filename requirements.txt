@@ -1,0 +1,6 @@
+flask
+gunicorn
+pandas
+numpy
+# Pin to the version that created your .pkl, e.g. scikit-learn==X.Y.Z
+scikit-learn
